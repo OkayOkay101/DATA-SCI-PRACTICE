@@ -1,24 +1,24 @@
 # DATA-SCI-PRACTICE
 
+[English](README.md) | [ภาษาไทย](README_TH.md) | [Dataset on Kaggle](https://www.kaggle.com/datasets/jayjoshi37/smartphone-usage-and-addiction-prediction)
+
+## Overview
+
 A learning time capsule preserving my first Data Science notebook, predicting smartphone addiction with K-Nearest Neighbors (`FirstOFMany.ipynb` and `Smartphone.csv` are kept untouched).
 
-[ภาษาไทย](README_TH.md) | [Dataset on Kaggle](https://www.kaggle.com/datasets/jayjoshi37/smartphone-usage-and-addiction-prediction)
-
-## Requirements
+## Tech Stack
 
 The notebook imports Python 3 with `pandas`, `numpy`, `matplotlib`, `seaborn`, `scikit-learn`, and `mlxtend`.
 
-## Setup
+## Setup and Usage
 
 Create a virtual environment and install the dependencies used in `FirstOFMany.ipynb`:
 
 ```bash
 python -m venv .venv
-.venv\Scripts\activate
+.venv\Scripts\activate            # macOS / Linux: source .venv/bin/activate
 pip install pandas numpy matplotlib seaborn scikit-learn mlxtend jupyter
 ```
-
-## Run the notebook
 
 Start Jupyter in the repository root so `FirstOFMany.ipynb` can read `Smartphone.csv`:
 
@@ -26,7 +26,7 @@ Start Jupyter in the repository root so `FirstOFMany.ipynb` can read `Smartphone
 jupyter notebook FirstOFMany.ipynb
 ```
 
-## How the notebook works
+## Features (How the Notebook Works)
 
 1. Loads `Smartphone.csv` (7,500 rows, 16 columns) and checks class balance in `addicted_label` (5,308 addicted, 2,192 not addicted).
 2. Fills missing values with `0`, maps `gender`, `stress_level`, `academic_work_impact`, and `addiction_level` to integers, and drops `transaction_id` and `user_id`.
@@ -45,9 +45,13 @@ At `k=41`, the model reaches `0.8662` accuracy on the 800-row test split.
 | [Confusion matrix](docs/images/03_confusion_matrix_knn41.png) | Test predictions for `KNeighborsClassifier(n_neighbors=41)` |
 | [Error rate vs K](docs/images/04_error_rate_vs_k.png) | Test error rate across `k=1..110` |
 
-## Project layout
+## Project Structure
 
-- `FirstOFMany.ipynb` original notebook preserved without edits
-- `Smartphone.csv` dataset with 7,500 records
-- `docs/images/` plots captured from running `FirstOFMany.ipynb`
-- `README.md` and `README_TH.md` documentation in English and Thai
+- `FirstOFMany.ipynb` — original notebook preserved without edits
+- `Smartphone.csv` — dataset with 7,500 records
+- `docs/images/` — plots captured from running `FirstOFMany.ipynb`
+- `README.md` and `README_TH.md` — documentation in English and Thai
+
+## License
+
+No license file is currently included in this repository.
